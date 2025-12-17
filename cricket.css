@@ -1,0 +1,20 @@
+body{
+    text-align: center;
+    /* background-image: url(images/gettyimages-2159854671-612x612.jpg);
+    background-size: cover;
+    background-repeat: no-repeat; */
+    /* background-position: center; */
+}
+.c-button{
+    height: 100px;
+    width: 100px;
+    border: none;
+    margin: 10px;
+    background-color: rgb(161, 219, 165);
+    border-radius: 50px;
+    cursor: pointer;
+    
+}
+.Choice-image{
+    height: 75px;
+}
